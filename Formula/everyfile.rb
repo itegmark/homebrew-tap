@@ -30,7 +30,8 @@ class Everyfile < Formula
       The app menu entry is in:
         #{opt_share}/applications
       Link it into ~/.local/share/applications to see Everyfile in your app menu.
-      Everyfile needs the desktop's Vulkan driver and libxkbcommon from your distribution.
+      Everyfile uses your distribution's desktop libraries, present on any Linux desktop:
+      libxkbcommon (with -x11), libwayland-client, libxcb, fontconfig and a Vulkan driver.
     EOS
   end
 
